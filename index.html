@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apple CarPlay Screens & Interfaces | Tesla-Style Car Displays | Mozart Electronics</title>
+<meta name="description" content="Wireless Apple CarPlay & Android Auto interfaces and Tesla-style vertical screens — 10.25″ to 16″. Screen replacement, 360° cameras, installation and wholesale pricing. Mozart Electronics, Los Angeles.">
+<meta name="keywords" content="Apple CarPlay, Android Auto, Tesla style screen, car vertical screen, CarPlay interface, car screen replacement, 360 camera, wholesale CarPlay, Mozart Electronics, Los Angeles">
+<link rel="canonical" href="https://www.applecarplay.net">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Apple CarPlay Screens & Interfaces | Mozart Electronics">
+<meta property="og:description" content="Wireless Apple CarPlay & Android Auto interfaces and Tesla-style vertical screens from 10.25″ to 16″. Installation, cameras, wholesale pricing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.applecarplay.net">
+<meta property="og:site_name" content="Mozart Electronics">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0c10;
+    --bg-2:#0f1319;
+    --panel:#141922;
+    --line:#232a35;
+    --ink:#eef1f5;
+    --muted:#8b95a5;
+    --accent:#00e0c6;
+    --accent-2:#3b82f6;
+    --glow:rgba(0,224,198,0.14);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Sora',sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:1160px;margin:0 auto;padding:0 26px}
+  .mono{font-family:'Space Grotesk',sans-serif}
+
+  /* nav */
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    background:rgba(10,12,16,0.85);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .logo{font-weight:700;font-size:19px;letter-spacing:-0.5px;color:var(--ink);display:flex;align-items:center;gap:9px}
+  .logo .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+  .logo small{display:block;font-size:10px;color:var(--muted);letter-spacing:2px;font-weight:400;margin-top:-2px}
+  .navlinks{display:flex;gap:32px;align-items:center}
+  .navlinks a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:400;transition:color .2s}
+  .navlinks a:hover{color:var(--ink)}
+  .navcall{
+    background:transparent;border:1px solid var(--accent);color:var(--accent);
+    padding:9px 18px;border-radius:8px;font-size:13px;font-weight:500;text-decoration:none;
+    transition:all .2s;font-family:'Space Grotesk',sans-serif;
+  }
+  .navcall:hover{background:var(--accent);color:#04140f}
+  .burger{display:none;background:none;border:none;color:var(--ink);font-size:24px;cursor:pointer}
+
+  /* hero */
+  .hero{padding:150px 0 90px;position:relative}
+  .hero::before{
+    content:"";position:absolute;top:-10%;left:50%;transform:translateX(-50%);
+    width:900px;height:600px;
+    background:radial-gradient(ellipse at center,var(--glow),transparent 65%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;text-align:center;max-width:860px;margin:0 auto}
+  .tag{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--panel);border:1px solid var(--line);
+    padding:7px 16px;border-radius:100px;font-size:13px;color:var(--muted);
+    margin-bottom:30px;font-family:'Space Grotesk',sans-serif;
+  }
+  .tag .live{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent)}
+  .hero h1{
+    font-size:clamp(38px,6.5vw,72px);font-weight:600;line-height:1.04;
+    letter-spacing:-2px;margin-bottom:26px;
+  }
+  .hero h1 .grad{
+    background:linear-gradient(120deg,var(--accent),var(--accent-2));
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .hero p{font-size:19px;color:var(--muted);max-width:600px;margin:0 auto 40px;font-weight:300}
+  .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{
+    padding:15px 30px;border-radius:10px;font-size:15px;font-weight:500;text-decoration:none;
+    transition:all .2s;font-family:'Space Grotesk',sans-serif;
+  }
+  .btn-fill{background:var(--accent);color:#04140f}
+  .btn-fill:hover{box-shadow:0 8px 30px var(--glow);transform:translateY(-1px)}
+  .btn-line{border:1px solid var(--line);color:var(--ink)}
+  .btn-line:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* screen sizes strip */
+  .sizes{margin-top:70px;position:relative}
+  .sizes-label{text-align:center;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:24px;font-family:'Space Grotesk',sans-serif}
+  .sizes-row{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+  .chip{
+    background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:20px 26px;text-align:center;min-width:92px;transition:all .25s;
+  }
+  .chip:hover{border-color:var(--accent);box-shadow:0 6px 24px var(--glow)}
+  .chip .sz{font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:600;color:var(--ink)}
+  .chip .u{font-size:11px;color:var(--muted);letter-spacing:1px;margin-top:2px}
+
+  section{padding:90px 0}
+  .eyebrow{font-family:'Space Grotesk',sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+  .h2{font-size:clamp(28px,4vw,44px);font-weight:600;letter-spacing:-1px;line-height:1.1;margin-bottom:18px}
+  .lead{font-size:17px;color:var(--muted);max-width:560px;font-weight:300}
+
+  /* products grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:52px}
+  .card{
+    background:linear-gradient(180deg,var(--panel),var(--bg-2));
+    border:1px solid var(--line);border-radius:16px;padding:32px 28px;transition:all .25s;
+  }
+  .card:hover{border-color:rgba(0,224,198,0.4);transform:translateY(-3px)}
+  .card .ic{
+    width:46px;height:46px;border-radius:11px;background:rgba(0,224,198,0.1);
+    border:1px solid rgba(0,224,198,0.25);display:flex;align-items:center;justify-content:center;
+    margin-bottom:20px;font-size:22px;
+  }
+  .card h3{font-size:20px;font-weight:600;margin-bottom:10px;letter-spacing:-0.3px}
+  .card p{font-size:14.5px;color:var(--muted);font-weight:300;line-height:1.65}
+
+  /* split feature */
+  .split{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .split .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .feat-list{list-style:none;margin-top:28px}
+  .feat-list li{
+    display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);
+    font-size:15.5px;color:#c3cad6;font-weight:300;
+  }
+  .feat-list li .k{color:var(--accent);font-family:'Space Grotesk',sans-serif;font-weight:600;flex-shrink:0}
+  .visual{
+    background:linear-gradient(155deg,#101620,#0a0e13);
+    border:1px solid var(--line);border-radius:20px;padding:44px 36px;position:relative;overflow:hidden;
+  }
+  .visual::before{
+    content:"";position:absolute;top:-40%;right:-20%;width:340px;height:340px;
+    background:radial-gradient(circle,var(--glow),transparent 60%);
+  }
+  .visual .big{font-family:'Space Grotesk',sans-serif;font-size:64px;font-weight:600;letter-spacing:-2px;line-height:1;position:relative}
+  .visual .big .grad{background:linear-gradient(120deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .visual .sub{color:var(--muted);font-size:15px;margin-top:14px;position:relative;font-weight:300}
+  .visual .divider{height:1px;background:var(--line);margin:28px 0;position:relative}
+  .visual .stat-row{display:flex;justify-content:space-between;position:relative}
+  .visual .stat-row div .n{font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:600;color:var(--ink)}
+  .visual .stat-row div .l{font-size:12px;color:var(--muted);margin-top:4px}
+
+  /* wholesale band */
+  .whole{text-align:center}
+  .whole .box{
+    background:linear-gradient(135deg,rgba(0,224,198,0.08),rgba(59,130,246,0.06));
+    border:1px solid rgba(0,224,198,0.25);border-radius:20px;padding:56px 40px;max-width:800px;margin:0 auto;
+  }
+  .whole .box .eyebrow{display:block}
+  .whole .box p{font-size:17px;color:var(--muted);margin:14px auto 30px;max-width:520px;font-weight:300}
+
+  /* contact */
+  .contact{text-align:center}
+  .phone-big{
+    font-family:'Space Grotesk',sans-serif;font-size:clamp(32px,5vw,52px);font-weight:600;
+    color:var(--ink);text-decoration:none;letter-spacing:-1px;display:inline-block;transition:color .2s;
+  }
+  .phone-big:hover{color:var(--accent)}
+  .contact .loc{color:var(--muted);margin-top:14px;font-size:15px;font-family:'Space Grotesk',sans-serif;letter-spacing:1px}
+
+  footer{border-top:1px solid var(--line);padding:50px 0 30px;background:var(--bg-2)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:30px}
+  footer .logo{margin-bottom:12px}
+  footer p{font-size:13.5px;color:var(--muted);font-weight:300;max-width:340px;line-height:1.7}
+  footer .fcol h4{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin-bottom:14px;font-family:'Space Grotesk',sans-serif}
+  footer .fcol a{display:block;color:#c3cad6;text-decoration:none;font-size:14px;margin-bottom:9px;font-weight:300;transition:color .2s}
+  footer .fcol a:hover{color:var(--accent)}
+  .copy{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;font-size:12.5px;color:var(--muted);text-align:center;font-family:'Space Grotesk',sans-serif;letter-spacing:0.5px}
+
+  @media(max-width:860px){
+    .navlinks{display:none}
+    .burger{display:block}
+    .split .wrap{grid-template-columns:1fr;gap:36px}
+    .grid{grid-template-columns:1fr}
+    .hero{padding:120px 0 70px}
+    section{padding:64px 0}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="logo"><span class="dot"></span><div>Mozart Electronics<small>APPLE CARPLAY</small></div></div>
+    <div class="navlinks">
+      <a href="#products">Products</a>
+      <a href="#features">Features</a>
+      <a href="#wholesale">Wholesale</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:8888505222" class="navcall">+1 888 850-5222</a>
+    </div>
+    <button class="burger" onclick="var m=document.getElementById('mob');m.style.display=m.style.display==='block'?'none':'block'">☰</button>
+  </div>
+  <div id="mob" style="display:none;background:#0f1319;border-top:1px solid var(--line)">
+    <div class="wrap" style="padding:14px 26px 20px;display:flex;flex-direction:column;gap:14px">
+      <a href="#products" style="color:#c3cad6;text-decoration:none" onclick="document.getElementById('mob').style.display='none'">Products</a>
+      <a href="#features" style="color:#c3cad6;text-decoration:none" onclick="document.getElementById('mob').style.display='none'">Features</a>
+      <a href="#wholesale" style="color:#c3cad6;text-decoration:none" onclick="document.getElementById('mob').style.display='none'">Wholesale</a>
+      <a href="#contact" style="color:#c3cad6;text-decoration:none" onclick="document.getElementById('mob').style.display='none'">Contact</a>
+      <a href="tel:8888505222" class="navcall" style="text-align:center">Call +1 888 850-5222</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="tag"><span class="live"></span> Wireless CarPlay · Android Auto · Los Angeles</div>
+    <h1>Turn any car into a <span class="grad">CarPlay</span> car.</h1>
+    <p>Wireless Apple CarPlay & Android Auto interfaces and Tesla-style vertical screens — from 10.25″ to 16″. Installed, warrantied, and available at wholesale.</p>
+    <div class="hero-cta">
+      <a href="tel:8888505222" class="btn btn-fill">Get a quote</a>
+      <a href="#products" class="btn btn-line">Explore screens</a>
+    </div>
+
+    <div class="sizes">
+      <div class="sizes-label">Tesla-style vertical screens</div>
+      <div class="sizes-row">
+        <div class="chip"><div class="sz">10.25″</div><div class="u">VERTICAL</div></div>
+        <div class="chip"><div class="sz">12″</div><div class="u">VERTICAL</div></div>
+        <div class="chip"><div class="sz">13″</div><div class="u">VERTICAL</div></div>
+        <div class="chip"><div class="sz">14″</div><div class="u">VERTICAL</div></div>
+        <div class="chip"><div class="sz">16″</div><div class="u">VERTICAL</div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="products">
+  <div class="wrap">
+    <div class="eyebrow">What we build</div>
+    <h2 class="h2">Screens, interfaces & integration.</h2>
+    <p class="lead">From plug-in CarPlay interfaces to full Tesla-style displays — engineered to keep your car's factory controls intact.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="ic">▦</div>
+        <h3>CarPlay & Android Auto Interfaces</h3>
+        <p>Wireless Apple CarPlay and Android Auto added to your existing system — maps, music, calls and Siri, controlled through your factory screen.</p>
+      </div>
+      <div class="card">
+        <div class="ic">▤</div>
+        <h3>Tesla-Style Vertical Screens</h3>
+        <p>Large vertical displays in 10.25″, 12″, 13″, 14″ and 16″ with built-in wireless CarPlay — climate and car functions stay right on screen.</p>
+      </div>
+      <div class="card">
+        <div class="ic">◱</div>
+        <h3>Screen Replacement</h3>
+        <p>Direct-fit factory screen upgrades in 9″, 10.25″ and 12″ — a clean, OEM-look replacement with modern resolution and response.</p>
+      </div>
+      <div class="card">
+        <div class="ic">◉</div>
+        <h3>Front / Back / 360° Cameras</h3>
+        <p>HD front, backup and 360° surround cameras for safe parking and complete visibility around the vehicle.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⚙</div>
+        <h3>Professional Installation</h3>
+        <p>Clean, factory-grade installation by our Los Angeles team — wiring done right, no aftermarket clutter, full functionality.</p>
+      </div>
+      <div class="card">
+        <div class="ic">◈</div>
+        <h3>Tech Support & Warranty</h3>
+        <p>Every product is backed by warranty and hands-on technical support — before, during and after installation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="split" id="features">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Why Mozart</div>
+      <h2 class="h2">Factory-integrated. Built to last.</h2>
+      <p class="lead">Every interface and screen is chosen to work with your car — not fight it.</p>
+      <ul class="feat-list">
+        <li><span class="k">01</span> Wireless CarPlay & Android Auto, no cables</li>
+        <li><span class="k">02</span> Keeps factory controls, climate and camera feeds</li>
+        <li><span class="k">03</span> Warranty and dedicated tech support included</li>
+        <li><span class="k">04</span> Wholesale pricing for shops and installers</li>
+      </ul>
+    </div>
+    <div class="visual">
+      <div class="big"><span class="grad">16″</span></div>
+      <div class="sub">Largest Tesla-style vertical screen in our lineup — a full command center for your dashboard.</div>
+      <div class="divider"></div>
+      <div class="stat-row">
+        <div><div class="n">5 sizes</div><div class="l">Vertical screens</div></div>
+        <div><div class="n">360°</div><div class="l">Camera coverage</div></div>
+        <div><div class="n">Wireless</div><div class="l">CarPlay + AA</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="whole" id="wholesale">
+  <div class="wrap">
+    <div class="box">
+      <span class="eyebrow">Wholesale</span>
+      <h2 class="h2">Wholesale pricing for shops & installers.</h2>
+      <p>Stock CarPlay interfaces, Tesla-style screens and cameras at wholesale rates, with tech support and warranty behind every unit. Reach out for a trade quote.</p>
+      <a href="tel:8888505222" class="btn btn-fill">Request wholesale pricing</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow" style="display:block">Get in touch</div>
+    <h2 class="h2">Let's build your setup.</h2>
+    <p class="lead" style="margin:0 auto 30px">Call or text for a quote, wholesale pricing, or install scheduling.</p>
+    <a href="tel:8888505222" class="phone-big">+1 (888) 850-5222</a>
+    <div class="loc">LOS ANGELES, CA</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo"><span class="dot"></span><div>Mozart Electronics<small>APPLE CARPLAY</small></div></div>
+      <p>Wireless Apple CarPlay & Android Auto interfaces, Tesla-style vertical screens, screen replacement, cameras and installation. Wholesale and retail, Los Angeles.</p>
+    </div>
+    <div class="fcol">
+      <h4>Explore</h4>
+      <a href="#products">Products</a>
+      <a href="#features">Features</a>
+      <a href="#wholesale">Wholesale</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="fcol">
+      <h4>Contact</h4>
+      <a href="tel:8888505222">+1 (888) 850-5222</a>
+      <a href="#">Los Angeles, CA</a>
+    </div>
+  </div>
+  <div class="wrap"><div class="copy">© 2026 Mozart Electronics · Apple CarPlay. All rights reserved.</div></div>
+</footer>
+
+</body>
+</html>
